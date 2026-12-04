@@ -78,12 +78,27 @@
       "permanent": true
     },
     {
+      "source": "/blog-sports-exchange-guide",
+      "destination": "/blog/understanding-sports-exchange-vs-traditional-bookmaker",
+      "permanent": true
+    },
+    {
       "source": "/blog-cricket-pitch-analytics.html",
       "destination": "/blog/cricket-match-formats-and-pitch-analytics-guide",
       "permanent": true
     },
     {
+      "source": "/blog-cricket-pitch-analytics",
+      "destination": "/blog/cricket-match-formats-and-pitch-analytics-guide",
+      "permanent": true
+    },
+    {
       "source": "/blog-champions-league-matchday-5.html",
+      "destination": "/blog/champions-league-matchday-5-fixtures-24-november-2026",
+      "permanent": true
+    },
+    {
+      "source": "/blog-champions-league-matchday-5",
       "destination": "/blog/champions-league-matchday-5-fixtures-24-november-2026",
       "permanent": true
     },
@@ -94,6 +109,11 @@
     },
     {
       "source": "/blog-champions-league-matchday-5-nov-25.html",
+      "destination": "/blog/champions-league-fixtures-25-november-2026-matchday-5",
+      "permanent": true
+    },
+    {
+      "source": "/blog-champions-league-matchday-5-nov-25",
       "destination": "/blog/champions-league-fixtures-25-november-2026-matchday-5",
       "permanent": true
     },
@@ -151,26 +171,6 @@
     {
       "source": "/terms-and-conditions",
       "destination": "/terms-and-conditions.html"
-    },
-    {
-      "source": "/blog",
-      "destination": "/blog.html"
-    },
-    {
-      "source": "/blog/understanding-sports-exchange-vs-traditional-bookmaker",
-      "destination": "/blog-sports-exchange-guide.html"
-    },
-    {
-      "source": "/blog/cricket-match-formats-and-pitch-analytics-guide",
-      "destination": "/blog-cricket-pitch-analytics.html"
-    },
-    {
-      "source": "/blog/champions-league-matchday-5-fixtures-24-november-2026",
-      "destination": "/blog-champions-league-matchday-5.html"
-    },
-    {
-      "source": "/blog/champions-league-fixtures-25-november-2026-matchday-5",
-      "destination": "/blog-champions-league-matchday-5-nov-25.html"
     }
   ],
   "headers": [
