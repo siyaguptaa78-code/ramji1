@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://www.ramji247sport.com/blog</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -99,6 +99,12 @@
   <url>
     <loc>https://www.ramji247sport.com/blog/champions-league-matchday-5-fixtures-24-november-2026</loc>
     <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ramji247sport.com/blog/champions-league-fixtures-25-november-2026-matchday-5</loc>
+    <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

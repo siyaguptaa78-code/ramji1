@@ -91,6 +91,16 @@
       "source": "/champions-league-matchday-5-fixtures-24-november-2026",
       "destination": "/blog/champions-league-matchday-5-fixtures-24-november-2026",
       "permanent": true
+    },
+    {
+      "source": "/blog-champions-league-matchday-5-nov-25.html",
+      "destination": "/blog/champions-league-fixtures-25-november-2026-matchday-5",
+      "permanent": true
+    },
+    {
+      "source": "/champions-league-fixtures-25-november-2026-matchday-5",
+      "destination": "/blog/champions-league-fixtures-25-november-2026-matchday-5",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -157,6 +167,10 @@
     {
       "source": "/blog/champions-league-matchday-5-fixtures-24-november-2026",
       "destination": "/blog-champions-league-matchday-5.html"
+    },
+    {
+      "source": "/blog/champions-league-fixtures-25-november-2026-matchday-5",
+      "destination": "/blog-champions-league-matchday-5-nov-25.html"
     }
   ],
   "headers": [
