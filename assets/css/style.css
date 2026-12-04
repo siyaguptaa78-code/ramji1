@@ -972,18 +972,20 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 14px;
 }
 
 .exchange-logo-badge {
   font-family: var(--font-heading);
-  font-size: 1.1rem;
+  font-size: 1.02rem;
   font-weight: 800;
   color: #ffffff;
   display: flex;
   align-items: center;
   gap: 8px;
+  min-width: 0;
 }
 
 .exchange-badge-tag {
@@ -995,6 +997,8 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: var(--radius-xs);
   border: 1px solid rgba(230, 31, 38, 0.3);
   white-space: nowrap;
+  flex-shrink: 0;
+  max-width: 100%;
 }
 
 .exchange-features {

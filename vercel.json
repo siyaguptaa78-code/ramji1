@@ -121,6 +121,31 @@
       "source": "/champions-league-fixtures-25-november-2026-matchday-5",
       "destination": "/blog/champions-league-fixtures-25-november-2026-matchday-5",
       "permanent": true
+    },
+    {
+      "source": "/australia-vs-england-5th-t20i-canberra-december-2-2026",
+      "destination": "/blog/australia-vs-england-5th-t20i-canberra-december-2-2026",
+      "permanent": true
+    },
+    {
+      "source": "/mohammedan-sporting-withdraws-from-ifl-financial-crisis",
+      "destination": "/blog/mohammedan-sporting-withdraws-from-ifl-financial-crisis",
+      "permanent": true
+    },
+    {
+      "source": "/mushfiqur-rahim-international-retirement-february-2027",
+      "destination": "/blog/mushfiqur-rahim-international-retirement-february-2027",
+      "permanent": true
+    },
+    {
+      "source": "/marc-marquez-retirement-bezzecchi-valencia-pole-2026",
+      "destination": "/blog/marc-marquez-retirement-bezzecchi-valencia-pole-2026",
+      "permanent": true
+    },
+    {
+      "source": "/india-womens-hockey-world-no-4-fih-ranking-2026",
+      "destination": "/blog/india-womens-hockey-world-no-4-fih-ranking-2026",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -197,6 +222,10 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
         }
       ]
     }
