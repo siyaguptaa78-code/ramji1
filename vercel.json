@@ -146,6 +146,16 @@
       "source": "/india-womens-hockey-world-no-4-fih-ranking-2026",
       "destination": "/blog/india-womens-hockey-world-no-4-fih-ranking-2026",
       "permanent": true
+    },
+    {
+      "source": "/harshit-rana-injury-scare-smat-delhi-kerala-december-4",
+      "destination": "/blog/harshit-rana-injury-scare-smat-delhi-kerala-december-4",
+      "permanent": true
+    },
+    {
+      "source": "/punjab-mumbai-582-run-record-smat-2026-abhishek-sharma-140",
+      "destination": "/blog/punjab-mumbai-582-run-record-smat-2026-abhishek-sharma-140",
+      "permanent": true
     }
   ],
   "rewrites": [
