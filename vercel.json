@@ -156,6 +156,26 @@
       "source": "/punjab-mumbai-582-run-record-smat-2026-abhishek-sharma-140",
       "destination": "/blog/punjab-mumbai-582-run-record-smat-2026-abhishek-sharma-140",
       "permanent": true
+    },
+    {
+      "source": "/chennai-singams-record-chase-ispl-season-4-opener-2026",
+      "destination": "/blog/chennai-singams-record-chase-ispl-season-4-opener-2026",
+      "permanent": true
+    },
+    {
+      "source": "/gukesh-vs-sindarov-world-chess-championship-game-10-2026",
+      "destination": "/blog/gukesh-vs-sindarov-world-chess-championship-game-10-2026",
+      "permanent": true
+    },
+    {
+      "source": "/vrinda-dinesh-83-off-27-india-a-women-england-a-sweep",
+      "destination": "/blog/vrinda-dinesh-83-off-27-india-a-women-england-a-sweep",
+      "permanent": true
+    },
+    {
+      "source": "/gukesh-sindarov-world-championship-game-9-score-2026",
+      "destination": "/blog/gukesh-sindarov-world-championship-game-9-score-2026",
+      "permanent": true
     }
   ],
   "rewrites": [
