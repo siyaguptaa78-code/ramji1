@@ -181,6 +181,11 @@
       "source": "/mitchell-marsh-quits-ipl-2027-lsg-psl-impact",
       "destination": "/blog/mitchell-marsh-quits-ipl-2027-lsg-psl-impact",
       "permanent": true
+    },
+    {
+      "source": "/india-sri-lanka-1st-odi-340-not-enough-rohit-kohli-centuries",
+      "destination": "/blog/india-sri-lanka-1st-odi-340-not-enough-rohit-kohli-centuries",
+      "permanent": true
     }
   ],
   "rewrites": [
