@@ -186,6 +186,16 @@
       "source": "/india-sri-lanka-1st-odi-340-not-enough-rohit-kohli-centuries",
       "destination": "/blog/india-sri-lanka-1st-odi-340-not-enough-rohit-kohli-centuries",
       "permanent": true
+    },
+    {
+      "source": "/dipa-karmakar-coaching-debut-shreyanshi-roy-gymnastics-gold",
+      "destination": "/blog/dipa-karmakar-coaching-debut-shreyanshi-roy-gymnastics-gold",
+      "permanent": true
+    },
+    {
+      "source": "/india-squash-teams-world-team-championship-knockouts-2026",
+      "destination": "/blog/india-squash-teams-world-team-championship-knockouts-2026",
+      "permanent": true
     }
   ],
   "rewrites": [
