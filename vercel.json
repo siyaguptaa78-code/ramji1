@@ -196,6 +196,16 @@
       "source": "/india-squash-teams-world-team-championship-knockouts-2026",
       "destination": "/blog/india-squash-teams-world-team-championship-knockouts-2026",
       "permanent": true
+    },
+    {
+      "source": "/hockey-brisbane-2032-olympic-programme-review",
+      "destination": "/blog/hockey-brisbane-2032-olympic-programme-review",
+      "permanent": true
+    },
+    {
+      "source": "/arjun-erigaisi-tata-steel-chess-masters-2027",
+      "destination": "/blog/arjun-erigaisi-tata-steel-chess-masters-2027",
+      "permanent": true
     }
   ],
   "rewrites": [
