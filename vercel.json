@@ -206,6 +206,16 @@
       "source": "/arjun-erigaisi-tata-steel-chess-masters-2027",
       "destination": "/blog/arjun-erigaisi-tata-steel-chess-masters-2027",
       "permanent": true
+    },
+    {
+      "source": "/brisbane-2032-olympics-cricket-hockey-review",
+      "destination": "/blog/brisbane-2032-olympics-cricket-hockey-review",
+      "permanent": true
+    },
+    {
+      "source": "/ahmedabad-commonwealth-games-2030-five-sports",
+      "destination": "/blog/ahmedabad-commonwealth-games-2030-five-sports",
+      "permanent": true
     }
   ],
   "rewrites": [
