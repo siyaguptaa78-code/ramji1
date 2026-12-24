@@ -246,6 +246,26 @@
       "source": "/india-men-first-world-squash-team-championship-medal-2026",
       "destination": "/blog/india-men-first-world-squash-team-championship-medal-2026",
       "permanent": true
+    },
+    {
+      "source": "/murali-sreeshankar-42-lakh-tops-ankle-rehabilitation-2026",
+      "destination": "/blog/murali-sreeshankar-42-lakh-tops-ankle-rehabilitation-2026",
+      "permanent": true
+    },
+    {
+      "source": "/chennai-total-chess-world-championship-tour-2027",
+      "destination": "/blog/chennai-total-chess-world-championship-tour-2027",
+      "permanent": true
+    },
+    {
+      "source": "/cricket-world-cup-2027-global-qualifier-teams",
+      "destination": "/blog/cricket-world-cup-2027-global-qualifier-teams",
+      "permanent": true
+    },
+    {
+      "source": "/england-south-africa-test-series-johannesburg-2026",
+      "destination": "/blog/england-south-africa-test-series-johannesburg-2026",
+      "permanent": true
     }
   ],
   "rewrites": [
