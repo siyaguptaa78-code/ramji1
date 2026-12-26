@@ -266,6 +266,16 @@
       "source": "/england-south-africa-test-series-johannesburg-2026",
       "destination": "/blog/england-south-africa-test-series-johannesburg-2026",
       "permanent": true
+    },
+    {
+      "source": "/hockey-india-league-2027-32-debutants-mohali",
+      "destination": "/blog/hockey-india-league-2027-32-debutants-mohali",
+      "permanent": true
+    },
+    {
+      "source": "/himanta-biswa-sarma-re-elected-bai-president-2026-2030",
+      "destination": "/blog/himanta-biswa-sarma-re-elected-bai-president-2026-2030",
+      "permanent": true
     }
   ],
   "rewrites": [
