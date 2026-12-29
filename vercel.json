@@ -286,6 +286,16 @@
       "source": "/khushi-katariya-hyderabad-toofans-hockey-india-league",
       "destination": "/blog/khushi-katariya-hyderabad-toofans-hockey-india-league",
       "permanent": true
+    },
+    {
+      "source": "/india-2000-international-cricket-matches-milestone-2026",
+      "destination": "/blog/india-2000-international-cricket-matches-milestone-2026",
+      "permanent": true
+    },
+    {
+      "source": "/india-sri-lanka-3-0-t20i-sweep-pune-december-2026",
+      "destination": "/blog/india-sri-lanka-3-0-t20i-sweep-pune-december-2026",
+      "permanent": true
     }
   ],
   "rewrites": [
