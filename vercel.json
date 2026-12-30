@@ -296,6 +296,16 @@
       "source": "/india-sri-lanka-3-0-t20i-sweep-pune-december-2026",
       "destination": "/blog/india-sri-lanka-3-0-t20i-sweep-pune-december-2026",
       "permanent": true
+    },
+    {
+      "source": "/tamil-nadu-double-gold-senior-national-basketball-2026",
+      "destination": "/blog/tamil-nadu-double-gold-senior-national-basketball-2026",
+      "permanent": true
+    },
+    {
+      "source": "/yashasvi-jaiswal-fourth-vijay-hazare-century-record",
+      "destination": "/blog/yashasvi-jaiswal-fourth-vijay-hazare-century-record",
+      "permanent": true
     }
   ],
   "rewrites": [
