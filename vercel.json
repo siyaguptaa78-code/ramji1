@@ -306,6 +306,16 @@
       "source": "/yashasvi-jaiswal-fourth-vijay-hazare-century-record",
       "destination": "/blog/yashasvi-jaiswal-fourth-vijay-hazare-century-record",
       "permanent": true
+    },
+    {
+      "source": "/inter-university-wushu-championship-1601-athletes-2026-27",
+      "destination": "/blog/inter-university-wushu-championship-1601-athletes-2026-27",
+      "permanent": true
+    },
+    {
+      "source": "/rohit-sharma-300th-odi-india-zimbabwe-eden-gardens",
+      "destination": "/blog/rohit-sharma-300th-odi-india-zimbabwe-eden-gardens",
+      "permanent": true
     }
   ],
   "rewrites": [
